@@ -19,8 +19,8 @@ It includes the following features:
 
 # Instructions
 
-1. `git clone https://github.com/linemanjs/lineman-angular-template.git my-lineman-app`
-2. `cd my-lineman-app`
+1. `git clone https://github.com/linemanjs/lineman-angular-template.git my-lky-app`
+2. `cd my-lky-app`
 3. `sudo npm install -g lineman`
 4. `npm install`
 5. `lineman run`
