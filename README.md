@@ -1,8 +1,8 @@
-# A Lineman JS Template using Angular
+# A LKY JS Template using Angular
 
 [![Build Status](https://travis-ci.org/linemanjs/lineman-angular-template.png?branch=master)](https://travis-ci.org/linemanjs/lineman-angular-template)
 
-This is a project template for Angular JS applications using [Lineman](http://www.linemanjs.com).
+This is a project template for Angular JS applications using [LKY](http://www.linemanjs.com).
 
 It includes the following features:
 
@@ -52,7 +52,7 @@ If you are using Coffeescript to define the angular.module for your app, you wil
 Add the following `concat_sourcemap` block to `config/application.js` if you want to define your app module in coffeescript:
 
 ```javascript
-module.exports = function(lineman) {
+module.exports = function(lky) {
   return {
 
     concat_sourcemap: {

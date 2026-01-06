@@ -5,8 +5,8 @@ describe "my angular app", ->
     Given -> browser.get "/"
 
     describe "when a user logs in", ->
-      Given -> element(By.model("credentials.username")).sendKeys "Ralph"
-      Given -> element(By.model("credentials.password")).sendKeys "Wiggum"
+      Given -> element(By.model("credentials.username")).sendKeys "Laxmi"
+      Given -> element(By.model("credentials.password")).sendKeys "Yadav"
       When  -> element(By.id("log-in")).click()
       Then  -> expect(element(By.binding("message")).getText()).toEqual("Mouse Over these images to see a directive at work")
 
